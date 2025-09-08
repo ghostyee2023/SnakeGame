@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视觉精美的贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+</head>
+<body>
+    <div class="game-container">
+        <div class="menu-screen" id="menu-screen">
+            <h1>贪吃蛇</h1>
+            <div class="menu-buttons">
+                <button id="start-game">开始游戏</button>
+                <button id="show-instructions">游戏说明</button>
+            </div>
+        </div>
+
+        <div class="game-screen" id="game-screen">
+            <div class="game-header">
+                <div class="score-container">
+                    <span>得分:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score-container">
+                    <span>最高分:</span>
+                    <span id="high-score">0</span>
+                </div>
+                <div class="game-controls">
+                    <button id="pause-game">暂停</button>
+                    <button id="mute-button" class="icon-button">🔊</button>
+                </div>
+            </div>
+            <canvas id="game-canvas"></canvas>
+        </div>
+
+        <div class="instructions-screen" id="instructions-screen">
+            <h2>游戏说明</h2>
+            <p>使用方向键或WASD控制蛇的移动方向。</p>
+            <p>吃到食物可以增加得分和蛇的长度。</p>
+            <p>避免撞到墙壁或自己的身体。</p>
+            <button id="back-to-menu">返回菜单</button>
+        </div>
+
+        <div class="game-over-screen" id="game-over-screen">
+            <h2>游戏结束</h2>
+            <p>你的得分: <span id="final-score">0</span></p>
+            <div class="menu-buttons">
+                <button id="restart-game">重新开始</button>
+                <button id="back-to-menu-from-game-over">返回菜单</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="sounds.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
